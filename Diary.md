@@ -15,3 +15,10 @@
 | 12 | November 30, 2019| first AutoCAD plugin completed with selection and some of the expected results |
 | 13 | December 5, 2019| Updating טופס ההצעה |
 | 14 | December 8, 2019| Submitted טופס ההצעה |
+| 15 | December 17, 2019| Continue studying c# language |
+| 16 | December 25, 2019 - January 10, 2020| נלחצתי בעבודה שלי ולא יכלתי להתקדם בפרויקט |
+| 17 | January 11, 2020| Back to project with the selection tool and ability to count the selected objects |
+| 18 | January 14, 2020| working on the objects and I can reach the coordinates for each line |
+| 19 | January 17, 2020| working on the analyzing of the lines and arrows detecting |
+| 20 | January 19, 2020| I found the direction for each arrow |
+| 21 | January 22, 2020| Start working on דוח אלפה |
