@@ -22,3 +22,18 @@
 | 19 | January 17, 2020| working on the analyzing of the lines and arrows detecting |
 | 20 | January 19, 2020| I found the direction for each arrow |
 | 21 | January 22, 2020| Start working on דוח אלפה |
+| 21 | January 24, 2020| Updating  דוח אלפה |
+| 21 | January 25, 2020| Submitted דוח אלפה |
+| 21 | February 5, 2020| changing of the analyzing algorithm to be more public|
+| 20 | February 15, 2020| all the arrows are able to analyze and determine |
+| 21 | February 22, 2020| I found the angles direction for each arrow |
+| 21 | February 27, 2020| editing the analyzing algorithm to be more accurate |
+| 21 | March 3, 2020| the pedestration lines has been analyzed |
+| 21 | March 10, 2020| Now i know how to edit on autocad and changing the colors, the pedestration lines becomes yellew and the arrows  becomes red|
+| 21 | March 17, 2020| I found the turn angle for each arrow |
+| 21 | March 22, 2020| we watched the online lecture with dr. Assaph |
+| 21 | March 23, 2020| Start working on analyzing routs |
+| 21 | March 30, 2020| finding the pairs of arrows that forms the enterance and the exit of the crossroad for each route |
+| 21 | April 7, 2020| Start working on the work schedule report|
+| 21 | April 15, 2020| Start working on the work schedule report|
+
