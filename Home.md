@@ -1,7 +1,7 @@
 # CAD - Computer Aided Design for Crossroads 
 Welcome to the wiki!
 
-My project analyzes the crossroads,detects their routes,finds the green light phases,
+My project analyzes the crossroads, detects their routes, finds the green light phases,
 and calculates the optimal schedule for the analyzed phases.
 
 
