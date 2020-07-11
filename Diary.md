@@ -47,14 +47,19 @@
 | 44 | May 23, 2020| All the intergreen cases can be found for each route|
 | 45 | May 30, 2020| the optimal traffic schedule can be found and calculated|
 | 46 | June 7, 2020| start working on the format of the imported and exported file|
-the pedestrian routes can be found|
 | 47 | June 10, 2020| The analyzed data can be expoted as XML file
 | 48 | June 12, 2020| start working on the second Command in order to calculate by importing XML File|
-| 49 | June 18, 2020| Done|
-| 46 | June 7, 2020| the pedestrian routes can be found|
+| 49 | June 18, 2020| Done after using regex in the analyzing text|
+| 50 | June 23, 2020| the pedestrian routes can be found|
+| 51 | June 28, 2020| the pedestrian routes result inserted into the calculation|
+| 52 | June 30, 2020| update the second command calculating algorythm after pedestrian modification|
+| 53 | July 1, 2020| start working on the last report|
+| 54 | July 7, 2020| updating the last report|
+| 55 | July 9, 2020| submitting the last report|
 
 
 
-the pedestrian routes result inserted into the calculation|
+
+
 
 
