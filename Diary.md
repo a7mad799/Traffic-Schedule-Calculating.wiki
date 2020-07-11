@@ -44,3 +44,17 @@
 | 41 | May 10, 2020| working on contraints algorithm to find the cases of traffic lights and use the intersection of drawn routes |
 | 42 | May 13, 2020| Start working on דוח בטא|
 | 43 | May 15, 2020| Submitted  דוח בטא|
+| 44 | May 23, 2020| All the intergreen cases can be found for each route|
+| 45 | May 30, 2020| the optimal traffic schedule can be found and calculated|
+| 46 | June 7, 2020| start working on the format of the imported and exported file|
+the pedestrian routes can be found|
+| 47 | June 10, 2020| The analyzed data can be expoted as XML file
+| 48 | June 12, 2020| start working on the second Command in order to calculate by importing XML File|
+| 49 | June 18, 2020| Done|
+| 46 | June 7, 2020| the pedestrian routes can be found|
+
+
+
+the pedestrian routes result inserted into the calculation|
+
+
